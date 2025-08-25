@@ -1,0 +1,20 @@
+# Core
+numpy
+pandas
+
+# NLP
+nltk
+
+# ML
+scikit-learn
+
+# Web App
+streamlit
+
+# Visualization
+matplotlib
+
+# Optional Deep Learning (can be removed if not needed)
+torch
+tensorflow
+transformers

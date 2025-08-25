@@ -1,0 +1,6 @@
+=== Example CLI Output ===
+Classification Report:
+(Your actual report will appear here after training on data/sample_dataset.csv)
+
+Text: I love this project!
+Sentiment: positive

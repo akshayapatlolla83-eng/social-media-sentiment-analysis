@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Data / models (keep sample)
+models/
+!models/.gitkeep
+data/*.csv
+!data/sample_dataset.csv
+
+# OS files
+.DS_Store
+Thumbs.db
