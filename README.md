@@ -10,6 +10,7 @@ This project performs sentiment analysis on short social media-style text using 
 - **Feature Extraction**: TF-IDF vectorization.
 - **Sentiment Classification**: Logistic Regression (easily swappable).
 - **Custom Prediction**: classify any user input (CLI or Web UI).
+- **Xquik CSV Imports**: batch-predict saved exports using common text column names.
 - **Sample Dataset**: small CSV included to try the pipeline quickly.
 - **Scalable Design**: ready to plug in real social media APIs (Twitter/X, Reddit).
 - **Optional Deep Learning**: easily extend to BERT/RoBERTa with `transformers`.
@@ -38,12 +39,12 @@ social-media-sentiment-analysis/
 ├── requirements.txt
 ├── main.py
 ├── app.py
+├── xquik_export.py
+├── test_xquik_export.py
 ├── .gitignore
 ├── LICENSE
-├── data/
-│   └── sample_dataset.csv
-├── screenshots/
-│   └── app_demo.png
+├── sample_dataset.csv
+├── app_demo.png
 └── example_output.txt
 ```
 
@@ -71,7 +72,7 @@ pip install -r requirements.txt
 
 ## ▶️ Run the CLI
 ```bash
-python main.py --train data/sample_dataset.csv --save-model models/model.pkl
+python main.py --train sample_dataset.csv --save-model models/model.pkl
 python main.py --predict "I love this project!" --load-model models/model.pkl
 ```
 
@@ -91,6 +92,12 @@ Then open the local URL that appears (usually http://localhost:8501).
 - The first run may download NLTK resources (stopwords, punkt).
 - `models/` folder is created automatically when training with `--save-model`.
 - To use your own dataset, provide a CSV with columns: `text,label`.
+
+## Xquik CSV Imports
+
+The Streamlit batch uploader accepts standard `text` CSVs and [Xquik tweet-search exports](https://docs.xquik.com/guides/tweet-search-export). It recognizes `tweet_text`, `full_text`, `content`, `body`, `message`, and `comment` as text fields while preserving a source ID in downloaded predictions.
+
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 ---
 
